@@ -1,0 +1,151 @@
+<!--
+Horse Family - Animal Simulator 3D
+
+Copyright (c) 2017-present Poki.com
+-->
+<!DOCTYPE html>
+
+<html>
+<head>
+<meta content="classroom6x.gitlab.io" name="website"/>
+<script type="text/javascript">
+		/**
+		 * Game config
+		 */
+
+		window.config = {
+			debug: false,
+			maxRatio: 16 / 9,
+			minRatio: 9 / 16,
+			numScreenshots: 4,
+			unityWebglBuildUrl: 'Build/POKI_HorseSimulator_b3.json',
+			unityWebglLoaderUrl: 'Build/UnityLoader.js'
+		};
+	</script>
+<meta charset="utf-8"/>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<title>Horse Family - Animal Simulator 3D  Unblocked - ClassRoom6x</title>
+<style>#overlay-extension-img {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 999999;
+    pointer-events: none;
+    width: 300px;
+    opacity: 1;
+}
+</style>
+<script>(() => {
+	var e = function(e) {
+			var n = RegExp("[?&]" + e + "=([^&]*)").exec(window.location.search);
+			return n && decodeURIComponent(n[1].replace(/\+/g, " "))
+		},
+		n = "kids" === e("tag"),
+		t = new(function() {
+			function e() {
+				var e = this;
+				this.queue = [], this.init = function(n) {
+					return void 0 === n && (n = {}), new Promise((function(t, o) {
+						e.enqueue("init", n, t, o)
+					}))
+				}, this.rewardedBreak = function() {
+					return new Promise((function(e) {
+						e(!1)
+					}))
+				}, this.noArguments = function(n) {
+					return function() {
+						e.enqueue(n)
+					}
+				}, this.oneArgument = function(n) {
+					return function(t) {
+						e.enqueue(n, t)
+					}
+				}, this.handleAutoResolvePromise = function() {
+					return new Promise((function(e) {
+						e()
+					}))
+				}, this.throwNotLoaded = function() {
+					console.debug("PokiSDK is not loaded yet. Not all methods are available.")
+				}
+			}
+			return e.prototype.enqueue = function(e, t, o, i) {
+				var r = {
+					fn: e,
+					options: t,
+					resolveFn: o,
+					rejectFn: i
+				};
+				n ? i && i() : this.queue.push(r)
+			}, e.prototype.dequeue = function() {
+				for (var e = function() {
+						var e = n.queue.shift(),
+							t = e,
+							o = t.fn,
+							i = t.options;
+						"function" == typeof window.PokiSDK[o] ? (null == e ? void 0 : e.resolveFn) || (null == e ? void 0 : e.rejectFn) ? window.PokiSDK[o](i).then((function() {
+							for (var n = [], t = 0; t < arguments.length; t++) n[t] = arguments[t];
+							"function" == typeof e.resolveFn && e.resolveFn.apply(e, n)
+						})).catch((function() {
+							for (var n = [], t = 0; t < arguments.length; t++) n[t] = arguments[t];
+							"function" == typeof e.rejectFn && e.rejectFn.apply(e, n)
+						})) : void 0 !== (null == e ? void 0 : e.fn) && window.PokiSDK[o](i) : console.error("Cannot execute " + e.fn)
+					}, n = this; this.queue.length > 0;) e()
+			}, e
+		}());
+	window.PokiSDK = {
+		init: t.init,
+		initWithVideoHB: t.init,
+		customEvent: t.throwNotLoaded,
+		commercialBreak: t.handleAutoResolvePromise,
+		rewardedBreak: t.rewardedBreak,
+		displayAd: t.throwNotLoaded,
+		destroyAd: t.throwNotLoaded,
+		getLeaderboard: t.handleAutoResolvePromise,
+		getSharableURL: function() {
+			return new Promise((function(e, n) {
+				return n()
+			}))
+		},
+		getURLParam: function(n) {
+			return e("gd" + n) || e(n) || ""
+		}
+	}, ["disableProgrammatic", "gameLoadingStart", "gameLoadingFinished", "gameInteractive", "roundStart", "roundEnd", "muteAd"].forEach((function(e) {
+		window.PokiSDK[e] = t.noArguments(e)
+	})), ["setDebug", "gameplayStart", "gameplayStop", "gameLoadingProgress", "happyTime", "setPlayerAge", "togglePlayerAdvertisingConsent", "logError", "sendHighscore", "setDebugTouchOverlayController"].forEach((function(e) {
+		window.PokiSDK[e] = t.oneArgument(e)
+	}));
+	var o, i = ((o = window.pokiSDKVersion) || (o = e("ab") || "v2.263.0"), "patch/poki-sdk-" + (n ? "kids" : "core") + "-" + o + ".js"),
+		r = document.createElement("script");
+	r.setAttribute("src", i), r.setAttribute("type", "text/javascript"), r.setAttribute("crossOrigin", "anonymous"), r.onload = function() {
+		return t.dequeue()
+	}, document.head.appendChild(r)
+})();</script>
+</head>
+<body style="overflow:hidden;">
+<div id="loader">
+<div id="slideshow">
+<div id="slideshow-top">
+<img alt="Horse Family - Animal Simulator 3D" id="thumbnail" src="data:image/jpg;base64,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" title="Horse Family - Animal Simulator 3D"/>
+<div id="slideshow-top-container">
+<div id="game-title">
+<h1>Horse Family - Animal Simulator 3D</h1>
+</div>
+<div id="progress-container">
+<div id="progress-bar">
+<div id="progress-fill" style="width:0%"></div>
+</div>
+<div id="progress-amount">0%</div>
+</div>
+</div>
+</div>
+<div id="slideshow-images"></div>
+<div id="slideshow-nav"></div>
+</div>
+</div>
+<div id="game-container">
+<div id="game"></div>
+</div>
+<script>!function(e){function t(i){if(n[i])return n[i].exports;var o=n[i]={i:i,l:!1,exports:{}};return e[i].call(o.exports,o,o.exports,t),o.l=!0,o.exports}var n={};t.m=e,t.c=n,t.d=function(e,n,i){t.o(e,n)||Object.defineProperty(e,n,{configurable:!1,enumerable:!0,get:i})},t.n=function(e){var n=e&&e.__esModule?function(){return e.default}:function(){return e};return t.d(n,"a",n),n},t.o=function(e,t){return Object.prototype.hasOwnProperty.call(e,t)},t.p="",t(t.s=1)}([function(e,t,n){"use strict";function i(){r.style.display="block",s.style.display="none",a(),PokiSDK.gameLoadingFinished(),window.removeSlideshowEventListeners()}function o(){if(!w){w=!0;var e=document.createElement("script");e.src=window.config.unityWebglLoaderUrl,e.addEventListener("load",function(){window.unityGame=window.UnityLoader.instantiate("game",window.config.unityWebglBuildUrl,{onProgress:d,Module:{onRuntimeInitialized:i}})}),PokiSDK.gameLoadingStart(),document.body.appendChild(e)}}function a(){var e=window.innerWidth,t=window.innerHeight,n=e/t;n>window.config.maxRatio?(r.style.height=t+"px",r.style.width=t*window.config.maxRatio+"px"):n<window.config.minRatio?(r.style.width=e+"px",r.style.height=e/window.config.minRatio+"px"):(r.style.width=e+"px",r.style.height=t+"px");var i=r.getBoundingClientRect();r.style.marginLeft=-.5*i.width+"px",r.style.marginTop=-.5*i.height+"px"}function d(e,t){if(e.Module){var n=100*t;l.style.width=n+"%",u.innerHTML=(n<<0)+"%";var i={percentageDone:n};PokiSDK.gameLoadingProgress(i),t>=1&&(c.className="done")}}Object.defineProperty(t,"__esModule",{value:!0}),t.startLoadingGame=o;var r=document.getElementById("game-container"),s=document.getElementById("loader"),c=document.getElementById("progress-container"),l=document.getElementById("progress-fill"),u=document.getElementById("progress-amount"),w=!1;window.addEventListener("resize",a),window.addEventListener("focus",a),window.PokiSDK.init().then(function(){window.pokiBridge?window.unityGame.SendMessage(window.pokiBridge,"ready"):window.pokiReady=!0}).catch(function(){window.pokiBridge?window.unityGame.SendMessage(window.pokiBridge,"adblock"):window.pokiAdBlock=!0,console.log("AdBlocker active")}),window.PokiSDK.setDebug(window.config&&window.config.debug)},function(e,t,n){e.exports=n(2)},function(e,t,n){"use strict";n(0),n(3),n(4)},function(e,t,n){"use strict";function i(){var e=1e3*p,t=S.querySelector("#slideshow-images .right"),n=t.getAttribute("data-idx")<<0;if(t.getAttribute("fullImageLoaded"))window.setTimeout(o,e);else{var i=Date.now();r("screenshots/"+(n+1)+".jpg")(function(n){t.querySelector("img").src=n.src,t.setAttribute("fullImageLoaded",!0);var a=Date.now()-i;a>e?o():window.setTimeout(o,e-a)})}}function o(){if(!N){var e=x+1;e>v-1&&(e=0),a(e)}}function a(e){x=e<<0;var t=x>0?x-1:v-1,n=x<v-1?x+1:0;S.querySelectorAll(".image").forEach(function(e){e.className===b+" left"&&(e.className=b+" fromLeft"),e.className===b+" right"&&(e.className=b+" fromRight"),-1===e.className.indexOf("inactive")&&(e.className+=" inactive")}),S.querySelector('[data-idx="'+x+'"]').className=b+" middle",S.querySelector('[data-idx="'+t+'"]').className=b+" left",S.querySelector('[data-idx="'+n+'"]').className=b+" right",B.querySelectorAll(".bullet").forEach(function(e,t){e.className="bullet",t===x&&(e.className+=" active")}),window.setTimeout(function(){S.querySelectorAll(".inactive").forEach(function(e){e.className=b+" inactive fromRight"})},1e3*h),i()}function d(){var e=window.innerWidth/window.innerHeight,t=u/E*e,n=u;t>w&&(t=w,n=t*E/e);var i=n*m,o=.5-n/2,a=n*g,d=-2*a,r=1+a,s=(1-n)/4-n/2,c=.5-.5*n-(i+n)/2-f,l=1-(1-n)/4-n/2,p=.5+.5*i+f,v=Math.min(s,c),y=Math.max(l,p);L.innerHTML="\n\t\t#slideshow-images {\n\t\t\theight: "+100*t+"vh;\n\t\t}\n\t\t#slideshow-images .image {\n\t\t\ttransition-duration: "+h+"s;\n\t\t\twidth: "+100*n+"vw;\n\t\t\theight: "+100*t+"vh;\n\t\t}\n\t\t#slideshow-images .middle {\n\t\t\ttransform: translateX("+100*o+"vw);\n\t\t}\n\t\t#slideshow-images .left {\n\t\t\ttransform: translateX("+100*v+"vw) scale("+m+");\n\t\t}\n\t\t#slideshow-images .right {\n\t\t\ttransform: translateX("+100*y+"vw) scale("+m+");\n\t\t}\n\t\t#slideshow-images .inactive.fromLeft {\n\t\t\ttransform: translateX("+100*d+"vw) scale("+m*g+");\n\t\t}\n\t\t#slideshow-images .inactive.fromRight {\n\t\t\ttransform: translateX("+100*r+"vw) scale("+m*g+");\n\t\t}\n\t"}function r(e){return function(t){var n=new Image;return"function"==typeof t&&(n.onload=function(){t(n),n.onload=null}),n.src=e,n}}function s(e,t){var n=e.slice(),i=[],o=n.length,a=function(e){i.push(e(function(){0==--o&&t(i)}))};n.forEach(a)}function c(){var e=document.createElement("div");return e.className=b,e}var l=n(0),u=.6,w=.7,m=.8,g=.5,f=0,h=.5,p=5,v=window.config.numScreenshots,y=document.getElementById("slideshow"),k=document.getElementById("slideshow-top"),B=document.getElementById("slideshow-nav"),S=document.getElementById("slideshow-images"),b="image",x=0,E=void 0,L=void 0,N=!1;r("screenshots/1-small.jpg")(function(e){E=e.width/e.height,L=document.createElement("style"),d(),document.body.appendChild(L),window.addEventListener("resize",d);for(var t=0;t<=v-1;t++){var n=document.createElement("div");n.className="bullet"+(0===t?" active":""),n.setAttribute("data-idx",t),B.appendChild(n)}r("thumbnail.jpg")(function(){k.className="active",r("screenshots/1.jpg")(function(e){var t=c();t.className=b+" middle",t.setAttribute("fullImageLoaded",!0),t.setAttribute("data-idx",0),t.appendChild(e),S.appendChild(t);for(var n=[],o=1;o<=v-1;o++)n.push(r("screenshots/"+(o+1)+"-small.jpg"));s(n,function(e){e.forEach(function(e){var t=(e.src.match(/screenshots\/([0-9]+)[-.]/)[1]<<0)-1,n=c();n.appendChild(e),n.setAttribute("data-idx",t),n.className=1===t?b+" right":t===v-1?b+" left":b+" inactive",S.appendChild(n)}),y.className="active",i()}),(0,l.startLoadingGame)()})})}),window.removeSlideshowEventListeners=function(){N=!0}},function(e,t,n){"use strict";window.initPokiBridge=function(e){window.pokiReady||window.pokiAdBlock?window.pokiReady?window.unityGame.SendMessage(e,"ready"):window.pokiAdBlock&&window.unityGame.SendMessage(e,"adblock"):window.pokiBridge=e,window.commercialBreak=function(){PokiSDK.commercialBreak().then(function(){window.unityGame.SendMessage(e,"commercialBreakCompleted")})},window.rewardedBreak=function(){PokiSDK.rewardedBreak().then(function(t){window.unityGame.SendMessage(e,"rewardedBreakCompleted",t.toString())})}}}]);</script>
+</body>
+</html>
